@@ -306,6 +306,15 @@ def validate_known_drift() -> None:
     require("[[queries]]" not in all_text, "obsolete [[queries]] link remains")
     require("不要写成 `|`" not in all_text, "CLAUDE.md: malformed escaped-pipe example")
     require("错误转义的 `|`" not in all_text, "wiki/SCHEMA.md: malformed escaped-pipe example")
+    protracted = read(WIKI / "works" / "on-protracted-war.md")
+    require("战争是政治的继续，政治是不流血的战争" not in protracted, "mixed On Protracted War quotation remains")
+    require("三个\"不是\"" not in all_text and "三个“不是”" not in all_text, "incorrect count in correct-ideas summary remains")
+    require("唯一经典定义来源" not in all_text, "overstated unique-source claim remains")
+    xunwu = read(WIKI / "works" / "xunwu-investigation.md")
+    require("实际政策的决定" not in xunwu, "Xunwu page still contains a quote from the Xingguo preface")
+    require("47家店铺" not in xunwu, "Xunwu page still contains an unverified shop count")
+    comparison = read(WIKI / "comparisons" / "theory-vs-practice.md")
+    require("> \"实践是检验真理的唯一标准。\"" not in comparison, "later summary is still formatted as a Practice quotation")
 
 
 def main() -> int:
