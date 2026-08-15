@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第三卷，人民出版社，1991年6月第2版"
+citation: "第1004—1006页"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/n1/2019/0228/c423771-30909154.html"
+verified_on: "2026-08-15"
+---
+
 # 为人民服务（Serve the People, 1944）
 
 > 人固有一死，或重于泰山，或轻于鸿毛。为人民利益而死，就比泰山还重；替法西斯卖力，替剥削人民和压迫人民的人去死，就比鸿毛还轻。

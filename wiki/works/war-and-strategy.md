@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第二卷，人民出版社，1991年6月第2版"
+citation: "第541—557页"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/n1/2019/0228/c423771-30909153.html"
+verified_on: "2026-08-15"
+---
+
 # 《战争和战略问题》（War and Strategy Problems，1938）
 
 > "枪杆子里面出政权。"——中国的问题离开武装斗争就不能解决。核心能力的不可替代性：你的"枪杆子"是什么？

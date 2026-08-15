@@ -1,3 +1,14 @@
+---
+source_status: verified
+edition: "《毛泽东文集》第7卷，人民出版社，1999年6月第1版"
+citation: "第204—244页"
+quote_status: normalized
+source_urls:
+  - "https://www.theorychina.org.cn/c/2024-06-19/1503074.shtml"
+  - "https://www.theorychina.org.cn/c/2023-12-21/1489824.shtml"
+verified_on: "2026-08-15"
+---
+
 # 关于正确处理人民内部矛盾的问题（On the Correct Handling of Contradictions Among the People, 1957）
 
 > 在我们的面前有两类社会矛盾，这就是敌我之间的矛盾和人民内部的矛盾。这是性质完全不同的两类矛盾。

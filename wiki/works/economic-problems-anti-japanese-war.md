@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第三卷，人民出版社，1991年6月第2版"
+citation: "第891—896页"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/n1/2019/0228/c423771-30909154.html"
+verified_on: "2026-08-15"
+---
+
 # 《抗日时期的经济问题和财政问题》（Economic and Financial Problems in the Anti-Japanese War，1942）
 
 > "发展经济，保障供给，是我们的经济工作和财政工作的总方针。"——最经典的经济方针表述，八个字解决经济和财政的关系问题。

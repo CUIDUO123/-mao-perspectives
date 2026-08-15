@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第四卷，人民出版社，1991年6月第2版"
+citation: "第1483—1490页"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/n1/2019/0228/c423771-30909155.html"
+verified_on: "2026-08-15"
+---
+
 # 《丢掉幻想，准备斗争》（Cast Away Illusions，Prepare for Struggle，1949）
 
 > "斗争，失败，再斗争，再失败，再斗争，直至胜利——这就是人民的逻辑。"——五评白皮书的首篇，两种世界观的终极对决。

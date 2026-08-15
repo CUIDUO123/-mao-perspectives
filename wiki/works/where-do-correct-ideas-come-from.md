@@ -1,3 +1,14 @@
+---
+source_status: verified
+edition: "《毛泽东文集》第8卷，人民出版社，1999年6月第1版"
+citation: "第320—321页"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/n1/2019/0621/c423733-31173735.html"
+  - "https://www.theorychina.org.cn/c/2023-12-21/1489824.shtml"
+verified_on: "2026-08-15"
+---
+
 # 人的正确思想是从哪里来的？（Where Do Correct Ideas Come From?, 1963）
 
 > 人的正确思想是从哪里来的？是从天上掉下来的吗？不是。是自己头脑里固有的吗？不是。人的正确思想，只能从社会实践中来，只能从社会的生产斗争、阶级斗争和科学实验这三项实践中来。

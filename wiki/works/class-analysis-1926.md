@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第一卷，人民出版社，1991年6月第2版"
+citation: "第3—11页"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/n1/2019/0228/c423771-30909156.html"
+verified_on: "2026-08-15"
+---
+
 # 中国社会各阶级的分析（Analysis of Classes in Chinese Society, 1926）
 
 > 谁是我们的敌人？谁是我们的朋友？这个问题是革命的首要问题。

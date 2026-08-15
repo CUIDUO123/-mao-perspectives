@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第3卷，人民出版社，1991年6月第2版"
+citation: "第795—803页"
+quote_status: normalized
+source_urls:
+  - "https://ebook.theorychina.org.cn/ebook/upload/storage/files/2022/07/26/96241bf235bd68bad86fed6360e6a8bc32635/files/basic-html/page17.html"
+verified_on: "2026-08-15"
+---
+
 # 改造我们的学习（Reform Our Study, 1941）
 
 > "实事"就是客观存在着的一切事物，"是"就是客观事物的内部联系，"求"就是我们去研究。

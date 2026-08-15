@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第二卷，人民出版社，1991年6月第2版"
+citation: "第662—711页"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/n1/2019/0228/c423771-30909153.html"
+verified_on: "2026-08-15"
+---
+
 # 新民主主义论（On New Democracy, 1940）
 
 > 中国革命的历史进程，必须分为两步：第一步是民主主义的革命，第二步是社会主义的革命。这是性质不同的两个革命过程。

@@ -1,3 +1,14 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第2卷，人民出版社，1991年6月第2版"
+citation: "第439—518页"
+quote_status: normalized
+source_urls:
+  - "https://ebook.theorychina.org.cn/ebook/upload/storage/files/2022/07/26/ce338174299cae528b65e87a9ba78a5164510/files/basic-html/page7.html"
+  - "https://www.theorychina.org.cn/c/2023-12-14/1488991.shtml"
+verified_on: "2026-08-15"
+---
+
 # 论持久战（On Protracted War, 1938）
 
 > 中日战争是持久战，最后胜利是中国的。持久战将表现为三个阶段：防御、相持、反攻。

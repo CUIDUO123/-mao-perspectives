@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第一卷，人民出版社，1991年6月第2版"
+citation: "第130—135页"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/n1/2019/0228/c423771-30909156.html"
+verified_on: "2026-08-15"
+---
+
 # 《我们的经济政策》（Our Economic Policy，1934）
 
 > "我们的经济政策的原则，是进行一切可能的和必须的经济方面的建设，集中经济力量供给战争，同时极力改良民众的生活。"——1934年在第二次全国苏维埃代表大会上的报告，是苏区经济政策的系统阐述。

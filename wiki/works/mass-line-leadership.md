@@ -1,3 +1,14 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第3卷，人民出版社，1991年6月第2版"
+citation: "第897—902页"
+quote_status: normalized
+source_urls:
+  - "https://ebook.theorychina.org.cn/ebook/upload/storage/files/2022/07/26/96241bf235bd68bad86fed6360e6a8bc32635/files/basic-html/page119.html"
+  - "https://ebook.theorychina.org.cn/ebook/upload/storage/files/2022/07/26/96241bf235bd68bad86fed6360e6a8bc32635/files/basic-html/page121.html"
+verified_on: "2026-08-15"
+---
+
 # 关于领导方法的若干问题（Some Questions Concerning Methods of Leadership, 1943）
 
 > 凡属正确的领导，必须是从群众中来，到群众中去。从群众中集中起来，再到群众中坚持下去。如此无限循环，一次比一次地更正确、更生动、更丰富。这就是马克思主义的认识论。

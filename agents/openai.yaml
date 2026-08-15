@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mao Perspectives"
+  short_description: "用调查、矛盾、力量与阶段、实践反馈分析现实问题并形成可验证行动"
+  default_prompt: "使用 $mao-perspectives，从事实、矛盾、力量与阶段出发分析这个问题，并给出可验证的下一步。"

@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第三卷，人民出版社，1991年6月第2版"
+citation: "第1029—1100页"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/n1/2019/0228/c423771-30909154.html"
+verified_on: "2026-08-15"
+---
+
 # 论联合政府（On Coalition Government, 1945）
 
 > 以中国最广大人民的最大利益为出发点的中国共产党人，相信自己的事业是完全合乎正义的，不惜牺牲自己个人的一切……难道还有什么不适合人民需要的思想、观点、意见、办法，舍不得丢掉的吗？

@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第三卷，人民出版社，1991年6月第2版"
+citation: "第1014—1020页"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/n1/2019/0228/c423771-30909154.html"
+verified_on: "2026-08-15"
+---
+
 # 《必须学会做经济工作》（We Must Learn to Do Economic Work，1945）
 
 > "我们是主张自力更生的。我们希望有外援，但是我们不能依赖它。"——自力更生不是排外，是"希望有外援，但绝不能依赖"。

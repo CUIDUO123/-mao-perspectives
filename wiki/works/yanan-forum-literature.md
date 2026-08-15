@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第三卷，人民出版社，1991年6月第2版"
+citation: "第847—879页"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/n1/2019/0228/c423771-30909154.html"
+verified_on: "2026-08-15"
+---
+
 # 在延安文艺座谈会上的讲话（Talks at the Yan'an Forum on Literature and Art, 1942）
 
 > 我们的文艺是为什么人的？这个问题，本来是马克思主义者特别是列宁所早已解决了的。但在我们各个抗日根据地从事文学艺术工作的同志中，这个问题似乎还没有得到明确的解决。

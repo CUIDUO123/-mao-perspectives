@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第一卷，人民出版社，1991年6月第2版"
+citation: "第97—108页"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/n1/2019/0228/c423771-30909156.html"
+verified_on: "2026-08-15"
+---
+
 # 星星之火，可以燎原（A Single Spark Can Start a Prairie Fire, 1930）
 
 > 它是站在海岸遥望海中已经看得见桅杆尖头了的一只航船，它是立于高山之巅远看东方已见光芒四射喷薄欲出的一轮朝日，它是躁动于母腹中的快要成熟了的一个婴儿。

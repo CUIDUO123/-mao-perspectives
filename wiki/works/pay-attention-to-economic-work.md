@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第一卷，人民出版社，1991年6月第2版"
+citation: "第119—126页"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/n1/2019/0228/c423771-30909156.html"
+verified_on: "2026-08-15"
+---
+
 # 《必须注意经济工作》（Pay Attention to Economic Work，1933）
 
 > "革命战争的激烈发展，要求我们动员群众，立即开展经济战线上的运动。"——在革命战争最紧张的时期强调经济建设，这一判断本身就是战略眼光。
