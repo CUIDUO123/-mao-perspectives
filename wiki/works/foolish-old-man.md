@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第三卷，人民出版社，1991年6月第2版"
+citation: "第1101—1104页"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/n1/2019/0228/c423771-30909154.html"
+verified_on: "2026-08-15"
+---
+
 # 愚公移山（The Foolish Old Man Who Removed the Mountains, 1945）
 
 > 下定决心，不怕牺牲，排除万难，去争取胜利。

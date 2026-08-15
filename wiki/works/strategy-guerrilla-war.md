@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第二卷，人民出版社，1991年6月第2版"
+citation: "第404—438页"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/n1/2019/0228/c423771-30909153.html"
+verified_on: "2026-08-15"
+---
+
 # 《抗日游击战争的战略问题》（Problems of Strategy in Guerrilla War Against Japan，1938）
 
 > "游击战争，在它对于一个大的敌人进行斗争的时候，是不能离开战略问题的。"——弱者如何把战术问题提升为战略问题，一个小团队如何改变游戏规则。

@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第1卷，人民出版社，1991年6月第2版"
+citation: "第282—298页"
+quote_status: normalized
+source_urls:
+  - "https://ebook.theorychina.org.cn/ebook/upload/storage/files/2022/07/26/a997a10380dffb8e19c75716cb048b8e28653/files/basic-html/page298.html"
+verified_on: "2026-08-15"
+---
+
 # 实践论（On Practice, 1937）
 
 > 通过实践而发现真理，又通过实践而证实真理和发展真理。实践、认识、再实践、再认识，循环往复以至无穷。

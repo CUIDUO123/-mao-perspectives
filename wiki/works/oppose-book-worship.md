@@ -1,3 +1,14 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第1卷，人民出版社，1991年6月第2版"
+citation: "第109—118页"
+quote_status: normalized
+source_urls:
+  - "https://ebook.theorychina.org.cn/ebook/upload/storage/files/2022/07/26/a997a10380dffb8e19c75716cb048b8e28653/files/basic-html/page125.html"
+  - "https://www.theorychina.org.cn/c/2021-06-08/1409366.shtml"
+verified_on: "2026-08-15"
+---
+
 # 反对本本主义（Oppose Book Worship, 1930）
 
 > 没有调查就没有发言权。调查就像"十月怀胎"，解决问题就像"一朝分娩"。

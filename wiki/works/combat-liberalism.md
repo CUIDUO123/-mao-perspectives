@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第二卷，人民出版社，1991年6月第2版"
+citation: "第359—361页"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/n1/2019/0228/c423771-30909153.html"
+verified_on: "2026-08-15"
+---
+
 # 反对自由主义（Combat Liberalism, 1937）
 
 > 自由主义取消思想斗争，主张无原则的和平，结果是腐朽庸俗的作风发生，使党和革命团体的某些组织和某些个人在政治上腐化起来。

@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东文集》第八卷，中共中央文献研究室编，人民出版社，1999年版"
+citation: "第34页（核心引文；篇名《在郑州会议上的讲话（节选）》）"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/n1/2019/0228/c423725-30948263.html"
+verified_on: "2026-08-15"
+---
+
 # 《在郑州会议上的讲话》（Speech at the Zhengzhou Conference，1959）
 
 > "价值法则是一个伟大的学校。"——承认经济规律不以人的意志为转移，是社会主义建设探索中最深刻的反思之一。

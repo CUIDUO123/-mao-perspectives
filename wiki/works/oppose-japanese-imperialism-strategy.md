@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第一卷，人民出版社，1991年6月第2版"
+citation: "第142—169页"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/n1/2019/0228/c423771-30909156.html"
+verified_on: "2026-08-15"
+---
+
 # 《论反对日本帝国主义的策略》（On Tactics Against Japanese Imperialism，1935）
 
 > "当着革命的形势已经改变的时候，革命的策略，革命的领导方式，也必须跟着改变。"——主要矛盾转化的经典案例：企业战略 pivot 的教科书级演示。

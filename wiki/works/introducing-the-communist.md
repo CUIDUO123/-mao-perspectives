@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第二卷，人民出版社，1991年6月第2版"
+citation: "第602—614页"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/n1/2019/0228/c423771-30909153.html"
+verified_on: "2026-08-15"
+---
+
 # 《共产党人》发刊词（Introducing The Communist, 1939）
 
 > 统一战线，武装斗争，党的建设，是中国共产党在中国革命中战胜敌人的三个法宝，三个主要的法宝。

@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第一卷，人民出版社，1991年6月第2版"
+citation: "第170—244页"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/n1/2019/0228/c423771-30909156.html"
+verified_on: "2026-08-15"
+---
+
 # 《中国革命战争的战略问题》（Problems of Strategy in China's Revolutionary War，1936）
 
 > "我们不但要研究一般战争的规律，还要研究特殊的革命战争的规律，还要研究更加特殊的中国革命战争的规律。"——这篇文章不只是军事论文，更是"如何研究任何复杂系统"的方法论教科书。

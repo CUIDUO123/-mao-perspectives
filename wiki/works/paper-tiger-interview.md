@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第四卷，人民出版社，1991年6月第2版"
+citation: "第1191—1196页"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/n1/2019/0228/c423771-30909155.html"
+verified_on: "2026-08-15"
+---
+
 # 《和美国记者安娜·路易斯·斯特朗的谈话》（Talk with the American Journalist Anna Louise Strong，1946）
 
 > "一切反动派都是纸老虎。看起来，反动派的样子是可怕的，但是实际上并没有什么了不起的力量。从长远的观点看问题，真正强大的力量不是属于反动派，而是属于人民。"——这篇谈话诞生了毛思想中最著名的战略判断。

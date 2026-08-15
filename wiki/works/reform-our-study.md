@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第3卷，人民出版社，1991年6月第2版"
+citation: "第795—803页"
+quote_status: normalized
+source_urls:
+  - "https://ebook.theorychina.org.cn/ebook/upload/storage/files/2022/07/26/96241bf235bd68bad86fed6360e6a8bc32635/files/basic-html/page17.html"
+verified_on: "2026-08-15"
+---
+
 # 改造我们的学习（Reform Our Study, 1941）
 
 > "实事"就是客观存在着的一切事物，"是"就是客观事物的内部联系，"求"就是我们去研究。
@@ -29,4 +39,4 @@
 
 - [[oppose-book-worship|反对本本主义]]：11 年前的前身——从反对本本主义到实事求是
 - [[on-practice|实践论]]：实践论是理论武器——改造学习是实践论的思想路线化
-- [[seek-truth-from-facts|实事求是]]：本文是"实事求是"概念的唯一经典定义来源
+- [[seek-truth-from-facts|实事求是]]：本文给出了"实事"、"是"、"求"的经典解释，是理解这一概念的重要文本来源

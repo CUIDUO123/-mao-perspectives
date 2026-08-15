@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东文集》第七卷，中共中央文献研究室编，人民出版社，1999年版"
+citation: "第23—49页"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/n1/2019/0621/c423733-31173723.html"
+verified_on: "2026-08-15"
+---
+
 # 论十大关系（On the Ten Major Relationships, 1956）
 
 > 提出这十个问题，都是围绕着一个基本方针，就是要把国内外一切积极因素调动起来，为社会主义事业服务。

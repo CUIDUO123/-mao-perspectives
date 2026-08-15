@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东文集》第八卷，中共中央文献研究室编，人民出版社，1999年版"
+citation: "第441—442页"
+quote_status: normalized
+source_urls:
+  - "https://www.dswxyjy.org.cn/GB/434461/434463/434810/index.html"
+verified_on: "2026-08-15"
+---
+
 # 《关于三个世界划分的理论》（Theory of the Three Worlds，1974）
 
 > "我看美国、苏联是第一世界。中间派，日本、欧洲、澳大利亚、加拿大，是第二世界。咱们是第三世界。"——大格局中的敌友划分，联合大多数、孤立少数的国际战略。

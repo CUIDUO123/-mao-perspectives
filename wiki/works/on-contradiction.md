@@ -1,3 +1,13 @@
+---
+source_status: verified
+edition: "《毛泽东选集》第1卷，人民出版社，1991年6月第2版"
+citation: "第299—340页"
+quote_status: normalized
+source_urls:
+  - "https://ebook.theorychina.org.cn/ebook/upload/storage/files/2022/07/26/a997a10380dffb8e19c75716cb048b8e28653/files/basic-html/page315.html"
+verified_on: "2026-08-15"
+---
+
 # 矛盾论（On Contradiction, 1937）
 
 > 对立统一规律是宇宙的根本规律。事物发展的根本原因，不在事物的外部而在事物的内部，在于事物内部的矛盾性。

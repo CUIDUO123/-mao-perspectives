@@ -1,8 +1,12 @@
-# Mao Perspectives Wiki v1.2.0
+# Mao Perspectives Wiki v2.0.0
 
-> 基于 [[Karpathy LLM Wiki]] 方法论构建
+> 基于 Karpathy LLM Wiki 方法论构建；它是外部方法论来源，不是本 Wiki 页面。
 > 三层结构：Raw → Wiki → Output
-> 收录《毛选》1-4卷、《毛泽东文集》1-8卷、《心之力》等早年文章 • 10 个核心概念 • 5 组辩证对比 • 37 篇深度 Wiki 著作页
+> 收录《毛选》1-4卷、《毛泽东文集》1-8卷 • 10 个核心概念 • 5 组辩证对比 • 36 篇深度著作页 • 9 篇关系索引页 • 1 篇争议材料 • 1 个来源登记页
+
+## 来源与版本
+
+- [[source-index|来源与版本登记]] — 证据优先级、36 篇已核验著作、争议材料边界和维护队列。
 
 ---
 
@@ -10,107 +14,127 @@
 
 | 概念 | 定义 | 关键问题 |
 |------|------|----------|
-| [[contradiction\|矛盾论]] | 对立统一是辩证法的核心，找主要矛盾和矛盾的主要方面 | 主要矛盾是什么？ |
-| [[practice\|实践论]] | 认识来源于实践，感性→理性→实践，循环往复 | 你实践过了吗？ |
-| [[seek-truth-from-facts\|实事求是]] | 从事实出发，不是从本本或主观愿望出发 | 事实是什么？ |
-| [[mass-line\|群众路线]] | 从群众中来，到群众中去 | 群众怎么看？ |
-| [[investigation\|调查研究]] | 没有调查就没有发言权 | 你掌握了多少材料？ |
-| [[protracted-war\|持久战思维]] | 防御→相持→反攻，以时间换空间 | 现在处于哪个阶段？ |
-| [[class-analysis\|阶级分析]] | 分清敌友是革命的首要问题 | 各方的利益和立场是什么？ |
-| [[self-reliance\|自力更生]] | 放在自己力量的基点上 | 你自己的根基在哪里？ |
-| [[criticism-self-criticism\|批评与自我批评]] | 三大作风之一，治病救人 | 你自己有什么问题？ |
-| [[one-divides-into-two\|一分为二]] | 事物都是对立的统一体，矛盾推动发展 | 新事物的矛盾在哪里？ |
+| [[contradiction|矛盾论]] | 对立统一是辩证法的核心，找主要矛盾和矛盾的主要方面 | 主要矛盾是什么？ |
+| [[practice|实践论]] | 认识来源于实践，感性→理性→实践，循环往复 | 你实践过了吗？ |
+| [[seek-truth-from-facts|实事求是]] | 从事实出发，不是从本本或主观愿望出发 | 事实是什么？ |
+| [[mass-line|群众路线]] | 从群众中来，到群众中去 | 群众怎么看？ |
+| [[investigation|调查研究]] | 没有调查就没有发言权 | 你掌握了多少材料？ |
+| [[protracted-war|持久战思维]] | 防御→相持→反攻，以时间换空间 | 现在处于哪个阶段？ |
+| [[class-analysis|阶级分析]] | 分清敌友是革命的首要问题 | 各方的利益和立场是什么？ |
+| [[self-reliance|自力更生]] | 放在自己力量的基点上 | 你自己的根基在哪里？ |
+| [[criticism-self-criticism|批评与自我批评]] | 三大作风之一，治病救人 | 你自己有什么问题？ |
+| [[one-divides-into-two|一分为二]] | 事物都是对立的统一体，矛盾推动发展 | 新事物的矛盾在哪里？ |
 
 ---
 
 ## 辩证对比
 
-- [[contradiction-vs-practice\|矛盾论 vs 实践论]] — 认识世界 vs 改造世界
-- [[principal-vs-secondary\|主要矛盾 vs 次要矛盾]] — 抓主要矛盾，兼顾次要
-- [[internal-vs-external\|内因 vs 外因]] — 内因是变化的根据，外因是变化的条件
-- [[strategy-vs-tactics\|战略藐视 vs 战术重视]] — 方向自信 + 执行严谨
-- [[theory-vs-practice\|理论 vs 实践]] — 从实践中来，到实践中去
+- [[contradiction-vs-practice|矛盾论 vs 实践论]] — 认识世界 vs 改造世界
+- [[principal-vs-secondary|主要矛盾 vs 次要矛盾]] — 抓主要矛盾，兼顾次要
+- [[internal-vs-external|内因 vs 外因]] — 内因是变化的根据，外因是变化的条件
+- [[strategy-vs-tactics|战略藐视 vs 战术重视]] — 方向自信 + 执行严谨
+- [[theory-vs-practice|理论 vs 实践]] — 从实践中来，到实践中去
 
 ---
 
-## 核心著作（37 篇深度 Wiki 页）
-
-### 早年（1 篇）
-- [[xin-zhili\|心之力]] (1917) — 早期哲学根基，主观能动性
+## 核心著作（36 篇深度 Wiki 页）
 
 ### 方法论基石（5 篇）
-- [[on-contradiction\|矛盾论]] (1937) — 唯物辩证法系统阐述
-- [[on-practice\|实践论]] (1937) — 辩证唯物主义认识论
-- [[oppose-book-worship\|反对本本主义]] (1930) — 调查研究方法论
-- [[where-do-correct-ideas-come-from\|人的正确思想是从哪里来的？]] (1963) — 千字认识论经典
-- [[on-ten-major-relationships\|论十大关系]] (1956) — 十大关系即十大矛盾，社会主义建设开篇
+- [[on-contradiction|矛盾论]] (1937) — 唯物辩证法系统阐述
+- [[on-practice|实践论]] (1937) — 辩证唯物主义认识论
+- [[oppose-book-worship|反对本本主义]] (1930) — 调查研究方法论
+- [[where-do-correct-ideas-come-from|人的正确思想是从哪里来的？]] (1963) — 千字认识论经典
+- [[on-ten-major-relationships|论十大关系]] (1956) — 十大关系即十大矛盾，社会主义建设开篇
 
 ### 调查研究实战（1 篇）
-- [[xunwu-investigation\|寻乌调查]] (1930) — 8 万字调查范本，从选点→分类→量化→交叉验证的完整方法论，创业者市场调研教科书
+- [[xunwu-investigation|寻乌调查]] (1930) — 8 万字调查范本，从选点→分类→量化→交叉验证的完整方法论，创业者市场调研教科书
 
 ### 战略思维（4 篇）
-- [[on-protracted-war\|论持久战]] (1938) — 三阶段战略模型，以弱胜强的逻辑
-- [[class-analysis-1926\|中国社会各阶级的分析]] (1926) — 分清敌友，阶级分析框架
-- [[hunan-peasant-movement\|湖南农民运动考察报告]] (1927) — 32 天调查，阶级内部细分
-- [[single-spark\|星星之火，可以燎原]] (1930) — 看实质不看现象的信念方法论
+- [[on-protracted-war|论持久战]] (1938) — 三阶段战略模型，以弱胜强的逻辑
+- [[class-analysis-1926|中国社会各阶级的分析]] (1926) — 分清敌友，阶级分析框架
+- [[hunan-peasant-movement|湖南农民运动考察报告]] (1927) — 32 天调查，阶级内部细分
+- [[single-spark|星星之火，可以燎原]] (1930) — 看实质不看现象的信念方法论
 
 ### 军事策略（7 篇）
-- [[strategy-chinese-revolutionary-war\|中国革命战争的战略问题]] (1936) — 一般→特殊→更特殊三层研究法，研究任何复杂系统的方法论
-- [[oppose-japanese-imperialism-strategy\|论反对日本帝国主义的策略]] (1935) — 主要矛盾转化后的战略转向，企业 pivot 经典案例
-- [[strategy-guerrilla-war\|抗日游击战争的战略问题]] (1938) — 弱者如何把战术问题提升为战略高度
-- [[war-and-strategy\|战争和战略问题]] (1938) — "枪杆子里出政权"，核心能力的不可替代性
-- [[concentrate-forces-annihilate\|集中优势兵力，各个歼灭敌人]] (1946) — 放弃次要目标，集中绝对优势兵力打歼灭战
-- [[northwest-battlefield-policy\|关于西北战场的作战方针]] (1947) — "存人失地，人地皆存"，蘑菇战术以弱耗强
-- [[present-situation-our-tasks\|目前形势和我们的任务]] (1947) — 十大军事原则，弱者系统性以弱胜强的操作手册
+- [[strategy-chinese-revolutionary-war|中国革命战争的战略问题]] (1936) — 一般→特殊→更特殊三层研究法，研究任何复杂系统的方法论
+- [[oppose-japanese-imperialism-strategy|论反对日本帝国主义的策略]] (1935) — 主要矛盾转化后的战略转向，企业 pivot 经典案例
+- [[strategy-guerrilla-war|抗日游击战争的战略问题]] (1938) — 弱者如何把战术问题提升为战略高度
+- [[war-and-strategy|战争和战略问题]] (1938) — "枪杆子里出政权"，核心能力的不可替代性
+- [[concentrate-forces-annihilate|集中优势兵力，各个歼灭敌人]] (1946) — 放弃次要目标，集中绝对优势兵力打歼灭战
+- [[northwest-battlefield-policy|关于西北战场的作战方针]] (1947) — "存人失地，人地皆存"，蘑菇战术以弱耗强
+- [[present-situation-our-tasks|目前形势和我们的任务]] (1947) — 十大军事原则，弱者系统性以弱胜强的操作手册
 
 ### 经济建设（5 篇）
-- [[pay-attention-to-economic-work\|必须注意经济工作]] (1933) — 战争时期也不能忽视经济，被封锁时的生存之道
-- [[our-economic-policy\|我们的经济政策]] (1934) — 公营+合作社+私人三种经济并存，反贪污反浪费
-- [[economic-problems-anti-japanese-war\|抗日时期的经济问题和财政问题]] (1942) — "发展经济保障供给"，以发展解决财政困难
-- [[learn-economic-work\|必须学会做经济工作]] (1945) — 自力更生的完整定义："希望有外援但不依赖"
-- [[zhengzhou-conference-speech\|在郑州会议上的讲话]] (1959) — "价值法则是一个伟大的学校"，纠错的勇气
+- [[pay-attention-to-economic-work|必须注意经济工作]] (1933) — 战争时期也不能忽视经济，被封锁时的生存之道
+- [[our-economic-policy|我们的经济政策]] (1934) — 公营+合作社+私人三种经济并存，反贪污反浪费
+- [[economic-problems-anti-japanese-war|抗日时期的经济问题和财政问题]] (1942) — "发展经济保障供给"，以发展解决财政困难
+- [[learn-economic-work|必须学会做经济工作]] (1945) — 自力更生的完整定义："希望有外援但不依赖"
+- [[zhengzhou-conference-speech|在郑州会议上的讲话]] (1959) — "价值法则是一个伟大的学校"，纠错的勇气
 
 ### 国际关系（4 篇）
-- [[paper-tiger-interview\|和美国记者斯特朗的谈话]] (1946) — "一切反动派都是纸老虎"，战略藐视的经典论述
-- [[cast-away-illusions-prepare-struggle\|丢掉幻想，准备斗争]] (1949) — 两种逻辑：帝国逻辑（捣乱→失败→灭亡）vs 人民逻辑（斗争→失败→胜利）
-- [[farewell-leighton-stuart\|别了，司徒雷登]] (1949) — "封锁吧，封锁十年八年中国什么都解决了"，被封锁时的心态
-- [[three-worlds-theory\|关于三个世界划分的理论]] (1974) — 联合大多数、孤立少数，分清敌友的国际版
+- [[paper-tiger-interview|和美国记者斯特朗的谈话]] (1946) — "一切反动派都是纸老虎"，战略藐视的经典论述
+- [[cast-away-illusions-prepare-struggle|丢掉幻想，准备斗争]] (1949) — 两种逻辑：帝国逻辑（捣乱→失败→灭亡）vs 人民逻辑（斗争→失败→胜利）
+- [[farewell-leighton-stuart|别了，司徒雷登]] (1949) — "封锁吧，封锁十年八年中国什么都解决了"，被封锁时的心态
+- [[three-worlds-theory|关于三个世界划分的理论]] (1974) — 联合大多数、孤立少数，分清敌友的国际版
 
 ### 思想方法与作风（5 篇）
-- [[reform-our-study\|改造我们的学习]] (1941) — 实事求是思想路线
-- [[combat-liberalism\|反对自由主义]] (1937) — 十一种自由主义表现
-- [[mass-line-leadership\|关于领导方法的若干问题]] (1943) — 群众路线系统方法论
-- [[serve-the-people\|为人民服务]] (1944) — 生死观与价值观核心
-- [[on-correct-handling\|关于正确处理人民内部矛盾]] (1957) — 两类矛盾学说
+- [[reform-our-study|改造我们的学习]] (1941) — 实事求是思想路线
+- [[combat-liberalism|反对自由主义]] (1937) — 十一种自由主义表现
+- [[mass-line-leadership|关于领导方法的若干问题]] (1943) — 群众路线系统方法论
+- [[serve-the-people|为人民服务]] (1944) — 生死观与价值观核心
+- [[on-correct-handling|关于正确处理人民内部矛盾]] (1957) — 两类矛盾学说
 
 ### 党的建设与统一战线（4 篇）
-- [[introducing-the-communist\|《共产党人》发刊词]] (1939) — 三大法宝
-- [[yanan-forum-literature\|在延安文艺座谈会上的讲话]] (1942) — 文艺为谁服务
-- [[on-coalition-government\|论联合政府]] (1945) — 三大作风完整论述
-- [[foolish-old-man\|愚公移山]] (1945) — 十六字精神凝练
+- [[introducing-the-communist|《共产党人》发刊词]] (1939) — 三大法宝
+- [[yanan-forum-literature|在延安文艺座谈会上的讲话]] (1942) — 文艺为谁服务
+- [[on-coalition-government|论联合政府]] (1945) — 三大作风完整论述
+- [[foolish-old-man|愚公移山]] (1945) — 十六字精神凝练
 
 ### 建国理论（1 篇）
-- [[on-new-democracy\|新民主主义论]] (1940) — 革命两步走，政治经济文化三维框架
+- [[on-new-democracy|新民主主义论]] (1940) — 革命两步走，政治经济文化三维框架
+
+---
+
+## 关系索引页（9 篇）
+
+这些页面用于补齐著作关系网络，不含未经核验的原文摘录，`source_status` 为 `bridge`。
+
+- [[care-about-masses-life|关心群众生活，注意工作方法]]
+- [[carry-revolution-through|将革命进行到底]]
+- [[changgang-investigation|长冈乡调查]]
+- [[emergency-meeting-1927|八七会议发言]]
+- [[get-organized|组织起来]]
+- [[intra-party-communication-1959|党内通信（1959）]]
+- [[paper-tiger-and-real-tiger|真老虎与纸老虎]]
+- [[seven-thousand-cadres-speech|七千人大会讲话]]
+- [[united-front-independence|统一战线中的独立自主]]
+
+## 争议材料（1 篇）
+
+- [[xin-zhili|《心之力》]] — 作文存在性有文献佐证；存世原文尚未核验，网络流传全文有争议。保留为思想史与来源审计条目，但不把流传长文作为毛泽东原文引用。
 
 ---
 
 ## 全集目录索引
 
 ### 《毛泽东选集》（4 卷）
-- [[selected-works-vol1\|第一卷 (1926-1937)]] — 18 篇，第一次和第二次国内革命战争
-- [[selected-works-vol2\|第二卷 (1937-1941)]] — 37 篇，抗战前期
-- [[selected-works-vol3\|第三卷 (1941-1945)]] — 29 篇，延安整风与大生产
-- [[selected-works-vol4\|第四卷 (1945-1949)]] — 61 篇，解放战争
+- [[selected-works-vol1|第一卷 (1926-1937)]] — 18 篇，第一次和第二次国内革命战争
+- [[selected-works-vol2|第二卷 (1937-1941)]] — 40 篇，抗战前期
+- [[selected-works-vol3|第三卷 (1941-1945)]] — 31 篇，延安整风与大生产
+- [[selected-works-vol4|第四卷 (1945-1949)]] — 70 篇，解放战争
 
 ### 《毛泽东文集》（8 卷）
-- [[collected-works-vol1\|第一卷 (1921-1937)]] — 67 篇，建党初期至土地革命
-- [[collected-works-vol2\|第二卷 (1937-1942)]] — 75 篇，抗战初至最困难时期
-- [[collected-works-vol3\|第三卷 (1943-1945)]] — 77 篇，整风至抗战胜利
-- [[collected-works-vol4\|第四卷 (1945-1947)]] — 64 篇，抗战胜利至战略反攻
-- [[collected-works-vol5\|第五卷 (1948-1949)]] — 115 篇，三大战役至建国
-- [[collected-works-vol6\|第六卷 (1949-1955)]] — 137 篇，建国初至过渡时期
-- [[collected-works-vol7\|第七卷 (1956-1958)]] — 72 篇，社会主义建设探索
-- [[collected-works-vol8\|第八卷 (1959-1975)]] — 88 篇，晚年思想
+
+以下是本地代表性主题索引，不是原卷逐篇完整目录：
+
+- [[collected-works-vol1|第一卷 (1921-1937)]] — 27 条代表篇目，建党初期至土地革命
+- [[collected-works-vol2|第二卷 (1937-1942)]] — 26 条代表篇目，抗战初至最困难时期
+- [[collected-works-vol3|第三卷 (1943-1945)]] — 18 条代表篇目，整风至抗战胜利
+- [[collected-works-vol4|第四卷 (1945-1947)]] — 18 条代表篇目，抗战胜利至战略反攻
+- [[collected-works-vol5|第五卷 (1948-1949)]] — 15 条代表篇目，三大战役至建国
+- [[collected-works-vol6|第六卷 (1949-1955)]] — 12 条代表篇目，建国初至过渡时期
+- [[collected-works-vol7|第七卷 (1956-1958)]] — 17 条代表篇目，社会主义建设探索
+- [[collected-works-vol8|第八卷 (1959-1975)]] — 13 条代表篇目，晚年思想
 
 ---
 
@@ -131,10 +155,10 @@
 
 ---
 
-## 查询记录
+## 维护说明
 
-参见 [[queries]] 目录
+本目录只收录稳定的概念、著作、对比、卷目录和来源登记。临时问答不进入 Wiki；维护规则见 [[SCHEMA|格式规范]]。
 
 ---
 
-*[[SCHEMA\|格式规范]] • 基于 [[Karpathy LLM Wiki]] 方法论*
+*[[SCHEMA|格式规范]] • 基于 Karpathy LLM Wiki 方法论*
